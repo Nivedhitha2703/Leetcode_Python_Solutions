@@ -255,3 +255,23 @@ The objective of this repository is not just to collect accepted solutions, but 
 ---
 
 ⭐ **Keep Learning. Keep Solving. Keep Improving.**
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Nivedhitha2703/Leetcode_Python_Solutions/tree/master/0672-bulb-switcher-ii) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Nivedhitha2703/Leetcode_Python_Solutions/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Nivedhitha2703/Leetcode_Python_Solutions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Nivedhitha2703/Leetcode_Python_Solutions/tree/master/0672-bulb-switcher-ii) |
+<!---LeetCode Topics End-->
