@@ -274,4 +274,12 @@ The objective of this repository is not just to collect accepted solutions, but 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Nivedhitha2703/Leetcode_Python_Solutions/tree/master/0672-bulb-switcher-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nivedhitha2703/Leetcode_Python_Solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Nivedhitha2703/Leetcode_Python_Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
